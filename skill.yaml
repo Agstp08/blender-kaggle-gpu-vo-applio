@@ -1,0 +1,5 @@
+name: "blender-kaggle-gpu-vo-applio"
+title: "Blender GPU on Kaggle and Character VO with Applio"
+description: "Render Blender animation on Kaggle's free GPU and voice its characters with Applio voice conversion, for short-form character videos."
+category: "Work and knowledge"
+include_in_prompt: false
