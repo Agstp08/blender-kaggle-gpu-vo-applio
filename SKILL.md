@@ -74,6 +74,15 @@ Work in this order: prepare the scene on a local machine first, render it headle
 
 - Check every converted line by listening to it before it goes into the edit, because a bad conversion is cheaper to redo than a finished video.
 
+## Emotion must follow the narration text (updated 2026-12-17)
+
+- Applio/RVC changes voice colour; it does not invent emotion. The emotion must already be in the source performance before conversion.
+- Split the script line by line and tag each line with its emotion from the text: hook/surprise, serious, warm, funny, sad, urgent, or calm closing.
+- Generate or record the source voice per line with that emotion: varied pitch, pace, pauses, emphasis, and breath. Never convert one flat read and expect Applio to add feeling.
+- Keep the approved locked voice profile/model for the character; do not swap models mid-video.
+- Listen per line after conversion: if the emotion does not match the words, redo the source line first, then reconvert. Fix flat, cadel, or wrong-emotion lines before editing.
+- For YouTube, tick the AI-content disclosure when the aired voice is AI-processed. Keep production-tool details internal, never on public pages.
+
 ## Put the video together
 
 - Encode the rendered frames and the converted voiceover into one 9:16 MP4 with ffmpeg, because the puppy videos publish as vertical short-form video.
